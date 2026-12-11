@@ -59,9 +59,11 @@ b{font-weight:600}
 .route{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:16px}
 .route a{min-height:48px;text-decoration:none;color:inherit;display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:15.5px;line-height:1.4}
 .route b.go{flex:none;font-size:15px;color:var(--bg);background:var(--navy);border-radius:6px;padding:3px 10px}
+.ask{margin:0 0 6px;font-size:16px;font-weight:700;color:var(--navy)}
 @media(max-width:600px){.route{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="route" aria-label="Chọn mục theo nhu cầu">
+<p class="ask">Bạn cần gì?</p>
+<section class="route" aria-label="Bạn cần gì?">
   <a href="#muc-a"><span>Trình chiếu lên TV</span><b class="go">Mục A</b></a>
   <a href="#muc-b"><span>Dùng camera, mic, loa của phòng</span><b class="go">Mục B</b></a>
 </section>
